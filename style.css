@@ -1,0 +1,109 @@
+.title{
+    height: 881px;
+    width: 734px;
+    background-color: #F9F3EA;
+    border-radius: 20px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.div{
+    display: flex;
+}
+.travel{
+    font-size: 65px;
+    margin-left: 200px;
+    line-height: 100%;
+}
+.div1{
+    display: flex;
+}
+.img1{
+    height: 150px;
+    width: 150px;
+    margin-top: 25px;
+}
+.name{
+    border-radius: 20px;
+    width: 419px;
+    height: 43px;
+    background-color: #FFFFFF;
+    border: solid 1px white;
+    margin-left: 40px;
+    margin-top: -70px;
+}
+.namee{
+    font-size: 18px;
+    line-height: 100%;
+    margin-left: 60px;
+}
+.datee{
+     font-size: 18px;
+    line-height: 100%;
+    margin-left: 60px;
+}
+.date{
+     border-radius: 20px;
+    width: 419px;
+    height: 43px;
+    background-color: #FFFFFF;
+    border: solid 1px white;
+    margin-left: 40px;
+    margin-top: -70px;
+}
+.emaill{
+ font-size: 18px;
+ line-height: 100%;
+margin-left: 60px;
+}
+.email{
+     border-radius: 20px;
+    width: 419px;
+    height: 43px;
+    background-color: #FFFFFF;
+    border: solid 1px white;
+    margin-left: 40px;
+    margin-top: -70px;
+}
+.passwordd{
+    font-size: 18px;
+ line-height: 100%;
+margin-left: 60px;
+}
+.password{
+     border-radius: 20px;
+    width: 419px;
+    height: 43px;
+    background-color: #FFFFFF;
+    border: solid 1px white;
+    margin-left: 40px;
+    margin-top: -70px;
+}
+.passwordd1{
+    font-size: 18px;
+    line-height: 100%;
+    margin-left: 60px;
+}
+.password1{
+    border-radius: 20px;
+    width: 419px;
+    height: 43px;
+    background-color: #FFFFFF;
+    border: solid 1px white;
+    margin-left: 40px;
+    margin-top: -70px;
+}
+.button{
+    width: 130px;
+    height: 43px;
+    border-radius: 10px;
+    background-color: #F1A501;
+    border: solid 1px #F1A501;
+    margin-top: 25px;
+    margin-left: 250px;
+}
+.sumbit{
+    font-size: 16px;
+    line-height: 100%;
+    color: #FFFFFF;
+    margin-top: 13px;
+}
